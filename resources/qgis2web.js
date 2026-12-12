@@ -12,7 +12,7 @@ var map = new ol.Map({
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([7667250.870961, 5070459.544057, 7813352.048739, 5195173.582984], map.getSize());
+map.getView().fit([7667262.135823, 5078150.221901, 7813244.030731, 5187387.723044], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
@@ -873,19 +873,6 @@ let measuring = false;
 
 //layer search
 
-var searchLayer = new SearchLayer({
-    layer: lyr_adm_1,
-    colName: 'Назва',
-    zoom: 10,
-    collapsed: true,
-    map: map,
-    maxResults: 10,
-    showOnFocus: false
-});
-map.addControl(searchLayer);
-document.getElementsByClassName('search-layer')[0].getElementsByTagName('button')[0].className += ' fa fa-binoculars';
-document.getElementsByClassName('search-layer-input-search')[0].placeholder = 'Search feature ...';
-    
 
 //scalebar
 
